@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automatic Wholesome Stories &amp; Narration for Short Form Content | John Flores</title>
+  <meta name="description" content="Wholesome Story Editor Automate: a Python + FFmpeg pipeline with Claude Code agents that turns a raw animal clip into a narrated story YouTube Short, with watermark removal, word-by-word captions, a ducked music bed and automated QA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=29">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none"></canvas>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <h1><a href="index.html">John Flores</a></h1>
+      <a class="back" href="index.html#automation">&larr; All projects</a>
+    </div>
+  </header>
+
+  <main class="page auto-page">
+    <header class="tk-head">
+      <p class="kicker">Automation &middot; Short-content auto editor &middot; Python + FFmpeg</p>
+      <h2>Automatic Wholesome Stories &amp; Narration for Short Form Content <small>WSEA</small></h2>
+      <p class="tagline">A raw animal clip in, a <span class="hl">narrated story Short</span> out. The narration drives the edit.</p>
+    </header>
+
+    <article class="auto bare" id="wsea">
+      <p class="pitch">AI agents read the footage frame by frame, remove watermarks and write a script in a style learned from 65 sample Shorts, and a rules check blocks invented sensitive facts. The footage is then fitted to the voice, with word-by-word captions, a music bed that dips under speech, and automated QA before delivery.</p>
+      <ul class="mini-stats">
+        <li><b>8</b><span>AI agents</span></li>
+        <li><b>65</b><span>sample Shorts studied</span></li>
+        <li><b>50+</b><span>automated tests</span></li>
+      </ul>
+      <div class="tech"><span><img src="icons/python.svg" alt="">Python</span><span>FFmpeg</span><span>faster-whisper</span><span>RapidOCR + OpenCV</span><span>edge-tts</span><span><img src="icons/claude.svg" alt="">Claude Code agents</span></div>
+
+      <p class="auto-label">How it works &middot; simplified</p>
+      <button type="button" class="dgm-preview" data-project="wsea" data-view="simple" aria-label="Open the simplified Automatic Wholesome Stories diagram full screen">
+        <span class="dgm-canvas">Loading the diagram&hellip;</span>
+        <span class="dgm-hint">Click to explore &#x2922;</span>
+      </button>
+      <div class="auto-actions">
+        <button type="button" class="btn primary" data-open="wsea" data-view="full">Open the in-depth diagram &#x2922;</button>
+        <span>Full screen, zoomable, read-only. Made in Diagram Maker.</span>
+      </div>
+
+      <p class="auto-label">Before &rarr; after &middot; one clip through the pipeline</p>
+      <div class="ba">
+        <figure><video controls preload="none" playsinline width="480" height="854" poster="img/wsea/marmot-original.webp"><source src="img/wsea/marmot-original.mp4" type="video/mp4"></video><figcaption><b>Before</b> &middot; the raw clip <span>1:11 &middot; no sound</span></figcaption></figure>
+        <span class="ba-arrow" aria-hidden="true">&rarr;</span>
+        <figure><video controls preload="none" playsinline width="720" height="1280" poster="img/wsea/marmot-meadow-friend.webp"><source src="img/wsea/marmot-meadow-friend.mp4" type="video/mp4"></video><figcaption><b>After</b> &middot; Why Did This Wild Marmot Hug Him <span>0:30</span></figcaption></figure>
+        <ul class="ticks ba-notes">
+          <li><b>71 s cut to 30 s:</b> AI agents mapped the footage and kept 8 story moments, each cut to fit its narration line.</li>
+          <li><b>Watermarks removed:</b> the TikTok logo and creator tag, which jump between two corners, are painted out on every frame.</li>
+          <li><b>480&times;854 to 1080&times;1920</b>, with slow push-in zooms on the key moments.</li>
+          <li><b>A story added:</b> a script in the learned style, narration, word-by-word captions and a warm music bed. The raw clip has no sound at all.</li>
+        </ul>
+      </div>
+
+      <p class="auto-label">Sample results &middot; made by the pipeline</p>
+      <div class="samples">
+        <figure><video controls preload="none" playsinline width="720" height="1280" poster="img/wsea/marmot-meadow-friend.webp"><source src="img/wsea/marmot-meadow-friend.mp4" type="video/mp4"></video><figcaption>Why Did This Wild Marmot Hug Him <span>0:30</span></figcaption></figure>
+        <figure><video controls preload="none" playsinline width="720" height="1280" poster="img/wsea/shepherd-and-toddler.webp"><source src="img/wsea/shepherd-and-toddler.mp4" type="video/mp4"></video><figcaption>Is This the Gentlest Dog Ever <span>0:27</span></figcaption></figure>
+        <figure><video controls preload="none" playsinline width="720" height="1280" poster="img/wsea/beluga-and-girl.webp"><source src="img/wsea/beluga-and-girl.mp4" type="video/mp4"></video><figcaption>How Kind Is This Beluga <span>0:12</span></figcaption></figure>
+      </div>
+
+      <p class="auto-next">Sister project: <a href="rvea.html">Automatic Rank Videos Editor for Short Form Content (RVEA) &rarr;</a></p>
+    </article>
+  </main>
+  <script src="sky.js?v=10"></script>
+  <script src="diagrams/wsea-simple.js?v=1"></script>
+  <script src="diagrams.js?v=5"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automatic Trading Signals &amp; Stock Dashboard for the PSE | John Flores</title>
+  <meta name="description" content="Automatic trading signals and a stock dashboard for the Philippine Stock Exchange: local Node.js boards on the open-source TradingView-API library that scan every PSE issue and score scalp trades with entry, stop-loss and targets.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css?v=29">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none"></canvas>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <h1><a href="index.html">John Flores</a></h1>
+      <a class="back" href="index.html#automation">&larr; All projects</a>
+    </div>
+  </header>
+
+  <main class="page auto-page">
+    <header class="tk-head">
+      <p class="kicker">Automation &middot; Market data dashboards &middot; Node.js</p>
+      <h2>Automatic Trading Signals &amp; Stock Dashboard for the PSE</h2>
+      <p class="tagline">Every Philippine stock scanned and scored: <span class="hl">BUY, SELL or no trade</span>, with entry, stop-loss and targets.</p>
+    </header>
+
+    <article class="auto bare" id="pse">
+      <p class="pitch">Three local boards built with Node.js on top of the open-source <a href="https://github.com/Mathieu2301/TradingView-API" target="_blank" rel="noopener">TradingView-API</a> library. A small server pulls every PSE (Philippine Stock Exchange) issue from TradingView&rsquo;s market scanner as JSON (nothing is scraped from HTML), caches it and serves it to the browser. The Scalpboard scores the most-traded issues for intraday scalps; the dashboard adds fundamentals, TradingView&rsquo;s technical ratings and a 52-week range strategy with fees and taxes. It suggests trades and never places an order.</p>
+      <ul class="mini-stats">
+        <li><b>247</b><span>PSE issues scanned</span></li>
+        <li><b>100</b><span>point signal score</span></li>
+        <li><b>8</b><span>timeframes of TA ratings</span></li>
+      </ul>
+      <div class="tech"><span><img src="icons/nodejs.svg" alt="">Node.js</span><span><img src="icons/javascript.svg" alt="">JavaScript</span><span>TradingView-API</span><span>TradingView scanner</span><span>axios</span></div>
+
+      <p class="auto-label">How to use it &middot; three local boards</p>
+      <pre class="code use-cmd"><code><span class="f">npm run</span> scalpboard      <span class="c"># http://127.0.0.1:5175  scalp signals</span>
+<span class="f">npm run</span> dashboard       <span class="c"># http://127.0.0.1:5174  every PSE issue + strategies</span>
+<span class="f">npm run</span> webqueryboard   <span class="c"># http://127.0.0.1:5176  plain table + JSON feed</span></code></pre>
+      <ul class="ticks use-notes">
+        <li><b>A score out of 100</b> for each of the 150 most-traded issues: price above VWAP (+25), above the 20-period EMA (+20), within 0.5% of the day&rsquo;s high (+20), relative volume of 2&times; or more (+20) and RSI between 50 and 80 (+15). Shorts are scored the same way in reverse.</li>
+        <li><b>BUY or SELL only when it all lines up:</b> a score of 75 or more with the VWAP, EMA, breakout and volume conditions all true. 90 or more is marked high conviction; the rest go on the watchlist or show no trade.</li>
+        <li><b>Entry, stop and targets</b> are set for you: entry at the current price, stop-loss and first target 30% of the day&rsquo;s range away, the second target twice as far.</li>
+        <li><b>Range 20/80</b> (dashboard): buy at or below 20% of the 52-week range, sell at or above 80%. Net gain counts the 0.25% commission, VAT on it, the 0.1% sales tax and the SCCP fee.</li>
+        <li><b>Signals only.</b> Nothing here connects to a broker or places an order.</li>
+      </ul>
+
+      <p class="auto-label">How the data flows</p>
+      <button type="button" class="dgm-preview" data-project="pse" data-view="full" aria-label="Open the PSE dashboard diagram full screen">
+        <span class="dgm-canvas">Loading the diagram&hellip;</span>
+        <span class="dgm-hint">Click to explore &#x2922;</span>
+      </button>
+
+      <p class="auto-label">The boards &middot; screenshots</p>
+      <div class="ui-shots">
+        <figure class="wide"><a class="zoom" href="img/pse/scalpboard.webp"><img src="img/pse/scalpboard.webp" alt="The Scalpboard: a dark table of PSE stocks with scores, BUY, SELL and WATCH signals, and the detail panel for a BUY on PHES" width="1440" height="900" loading="lazy"><span class="zoom-hint" aria-hidden="true">&#x2922; Enlarge</span></a><figcaption><b>Scalpboard</b> The 150 most-traded issues scored out of 100. A BUY or SELL row shows its entry, stop-loss, both targets and the conditions that fired</figcaption></figure>
+        <figure><a class="zoom" href="img/pse/dashboard.webp"><img src="img/pse/dashboard.webp" alt="The Philippine Stocks dashboard: market stats, filters, a sector bar chart, the stock table and the detail panel" width="1440" height="900" loading="lazy"><span class="zoom-hint" aria-hidden="true">&#x2922; Enlarge</span></a><figcaption><b>Philippine Stocks dashboard</b> All PSE issues with market stats, sector counts, search and filters, and a detail panel per stock</figcaption></figure>
+        <figure><a class="zoom" href="img/pse/technicals.webp"><img src="img/pse/technicals.webp" alt="The detail panel showing technical ratings, moving averages and the multi-timeframe ratings for ICT" width="1440" height="900" loading="lazy"><span class="zoom-hint" aria-hidden="true">&#x2922; Enlarge</span></a><figcaption><b>Technical ratings</b> TradingView’s overall, moving-average and oscillator ratings, plus the rating on 8 timeframes from 1 minute to 1 month</figcaption></figure>
+        <figure><a class="zoom" href="img/pse/range-strategy.webp"><img src="img/pse/range-strategy.webp" alt="The Range 20/80 panel for ICT: range position, entry and exit prices, quantity, fees and net gain" width="1440" height="900" loading="lazy"><span class="zoom-hint" aria-hidden="true">&#x2922; Enlarge</span></a><figcaption><b>Range 20/80 strategy</b> Buy at 20% of the 52-week range, sell at 80%, with the net gain after PSE fees and taxes</figcaption></figure>
+        <figure><a class="zoom" href="img/pse/webqueryboard.webp"><img src="img/pse/webqueryboard.webp" alt="A plain table of PSE issues with open, high, low, close, change, volume, value, market cap and sector" width="1440" height="900" loading="lazy"><span class="zoom-hint" aria-hidden="true">&#x2922; Enlarge</span></a><figcaption><b>WebQueryBoard</b> A bare table of every issue, plus an open JSON feed that other tools can read</figcaption></figure>
+      </div>
+
+      <p class="auto-next">More automation: <a href="rvea.html">RVEA &rarr;</a> &middot; <a href="wsea.html">WSEA &rarr;</a></p>
+    </article>
+  </main>
+
+  <dialog class="lightbox" aria-label="Enlarged screenshot">
+    <button class="lb-close" type="button" aria-label="Close">&times;</button>
+    <img alt="">
+  </dialog>
+  <script>
+    // Click a screenshot to see it full size; without JavaScript the link just opens the image.
+    const lb = document.querySelector('.lightbox'), lbImg = lb.querySelector('img');
+    document.querySelectorAll('a.zoom').forEach(a => a.addEventListener('click', e => {
+      if (!lb.showModal) return;
+      e.preventDefault();
+      lbImg.src = a.getAttribute('href');
+      lbImg.alt = a.querySelector('img').alt;
+      lb.showModal();
+    }));
+    lb.addEventListener('click', () => lb.close());
+    lb.addEventListener('close', () => lbImg.removeAttribute('src'));
+  </script>
+  <script src="sky.js?v=10"></script>
+  <script src="diagrams/pse-full.js?v=1"></script>
+  <script src="diagrams.js?v=5"></script>
+</body>
+</html>

@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=20">
+  <link rel="stylesheet" href="style.css?v=29">
 </head>
 <body>
   <canvas id="sky" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none"></canvas>
@@ -20,7 +20,6 @@
   <div class="layout">
     <aside class="sidebar">
       <div class="photo"><img src="me.webp" alt="Photo of John Flores"></div>
-      <h2 class="name">John Flores</h2>
       <p class="role">Full Stack Developer</p>
       <p class="pill">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zm-6 9.2V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.8l-6 3.3-6-3.3z"/></svg>
@@ -68,29 +67,33 @@
         </div>
       </a>
 
-      <h2 class="section-title">More projects</h2>
+      <h2 class="section-title" id="automation">Automation projects</h2>
+
       <div class="projects">
-        <article class="project soon">
-          <div class="thumb"><span>Coming soon</span></div>
+        <a class="project" href="rvea.html">
+          <div class="thumb shot dgm-thumb"><span class="dgm-bg"><img src="img/rvea/diagram-thumb.webp" alt="Part of the RVEA in-depth diagram, with three Shorts it made" width="1080" height="608"></span><span class="vids" aria-hidden="true"><img src="img/rvea/e-girl-makeups-part-2.webp" alt="" width="360" height="640"><img src="img/rvea/worst-fails-part-3.webp" alt="" width="360" height="640"><img src="img/rvea/worst-pudding-disaster.webp" alt="" width="360" height="640"></span></div>
           <div class="info">
-            <h3>Project Two</h3>
-            <div class="tech"><span><img src="icons/javascript.svg" alt="">JavaScript</span></div>
+            <h3>Automatic Rank Videos Editor for Short Form Content <small>RVEA</small></h3>
+            <p>5&ndash;7 TikTok links in, a finished &ldquo;Ranking Best ___&rdquo; Short out. Ranked by real TikTok stats, rendered in one FFmpeg pass.</p>
+            <div class="tech"><span><img src="icons/python.svg" alt="">Python</span><span>FFmpeg</span><span><img src="icons/claude.svg" alt="">Claude Code agents</span></div>
           </div>
-        </article>
-        <article class="project soon">
-          <div class="thumb"><span>Coming soon</span></div>
+        </a>
+        <a class="project" href="wsea.html">
+          <div class="thumb shot dgm-thumb"><span class="dgm-bg"><img src="img/wsea/diagram-thumb.webp" alt="Part of the Automatic Wholesome Stories in-depth diagram, with three Shorts it made" width="1080" height="608"></span><span class="vids" aria-hidden="true"><img src="img/wsea/marmot-meadow-friend.webp" alt="" width="360" height="640"><img src="img/wsea/shepherd-and-toddler.webp" alt="" width="360" height="640"><img src="img/wsea/beluga-and-girl.webp" alt="" width="360" height="640"></span></div>
           <div class="info">
-            <h3>Project Three</h3>
-            <div class="tech"><span><img src="icons/python.svg" alt="">Python</span></div>
+            <h3>Automatic Wholesome Stories &amp; Narration for Short Form Content <small>WSEA</small></h3>
+            <p>A raw animal clip in, a narrated story Short out. The narration drives the edit: captions, music and QA are automatic.</p>
+            <div class="tech"><span><img src="icons/python.svg" alt="">Python</span><span>FFmpeg</span><span>faster-whisper</span><span><img src="icons/claude.svg" alt="">Claude Code agents</span></div>
           </div>
-        </article>
-        <article class="project soon">
-          <div class="thumb"><span>Coming soon</span></div>
+        </a>
+        <a class="project" href="pse.html">
+          <div class="thumb shot dgm-thumb"><span class="dgm-bg"><img src="img/pse/diagram-thumb.webp" alt="Part of the PSE dashboard diagram, with screenshots of the Scalpboard and the stock dashboard" width="1080" height="608"></span><span class="shots" aria-hidden="true"><img src="img/pse/card-range-strategy.webp" alt="" width="480" height="300"><img src="img/pse/card-dashboard.webp" alt="" width="480" height="300"><img src="img/pse/card-scalpboard.webp" alt="" width="480" height="300"></span></div>
           <div class="info">
-            <h3>Project Four</h3>
-            <div class="tech"><span><img src="icons/cplusplus.svg" alt="">C++</span></div>
+            <h3>Automatic Trading Signals &amp; Stock Dashboard for the PSE</h3>
+            <p>Every Philippine stock scanned and scored for scalp trades: BUY or SELL with entry, stop-loss and targets, plus a full market dashboard.</p>
+            <div class="tech"><span><img src="icons/nodejs.svg" alt="">Node.js</span><span><img src="icons/javascript.svg" alt="">JavaScript</span><span>TradingView-API</span></div>
           </div>
-        </article>
+        </a>
       </div>
     </main>
   </div>
